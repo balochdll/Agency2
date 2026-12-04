@@ -675,6 +675,8 @@ form.lead .form-error{grid-column:1/-1;font-size:14.5px;font-weight:600;color:va
 .js .pledge.rv.in .pledges li:nth-child(2){transition-delay:.15s}
 .js .pledge.rv.in .pledges li:nth-child(3){transition-delay:.3s}
 @media (max-width:900px){.pledge{grid-template-columns:minmax(0,1fr)}.pledge-head h3{max-width:none}.pledges{grid-template-columns:minmax(0,1fr);gap:20px}.pledges li{padding:0 0 0 20px}}
+/* phones: same words, less height (logo beside the heading, tighter spacing) */
+@media (max-width:600px){.pledge{gap:16px;padding:20px}.pledge-head{flex-direction:row;align-items:center;gap:12px}.pledge-head img{width:36px}.pledge-head h3{font-size:24px}.pledges{gap:12px}.pledges li{gap:2px;padding-left:14px}.pledges b{font-size:17px}.pledges span{font-size:15px;line-height:1.4}}
 @media (prefers-reduced-motion:reduce){.js .pledge.rv .pledges li{opacity:1;transform:none}}
 
 /* footer: mast */
