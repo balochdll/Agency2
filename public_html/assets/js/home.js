@@ -53,19 +53,6 @@
     jsteps.forEach(function(st){jo.observe(st)});
   } else jsteps.forEach(function(st){st.classList.add('on')});
 
-  // packages: choose one of three; the modules it includes light up
-  var pk=$('#pk'), ptabs=$$('.seg button',pk), ppanels=$$('.pk-panel',pk), pmods=$$('.mods li',pk), plan=1, corePick=0, pkManual=false, pkTimer=null;
-  function paintMods(){pmods.forEach(function(m){var min=+m.dataset.min, core=m.dataset.core;m.classList.toggle('on',plan===0?(core!==undefined?+core===corePick:min===0):min<=plan)})}
-  function setPlan(i){plan=i;pk.setAttribute('data-plan',i);ptabs.forEach(function(t,k){t.setAttribute('aria-pressed',k===i)});ppanels.forEach(function(p,k){p.classList.toggle('on',k===i)});paintMods()}
-  ptabs.forEach(function(t,i){t.addEventListener('click',function(){pkManual=true;setPlan(i)})});
-  if(!reduce){
-    setInterval(function(){if(plan===0){corePick=(corePick+1)%3;paintMods()}},1500);
-    if('IntersectionObserver' in window) new IntersectionObserver(function(es){
-      clearInterval(pkTimer);
-      if(es[0].isIntersecting) pkTimer=setInterval(function(){if(!pkManual)setPlan((plan+1)%3)},4800);
-    },{threshold:.4}).observe(pk);
-  }
-
   // services menu: opens on hover, on focus of its button, or on click
   var hs=$('.has-sub');
   if(hs){
@@ -114,11 +101,6 @@
     co.observe($('.device'));
   }
   $('#replay').addEventListener('click',autoplay);
-
-  // flow diagram pause
-  var pipe=$('#pipe'), fb=$('#flowBtn');
-  fb.addEventListener('click',function(){var on=fb.getAttribute('aria-pressed')!=='true';fb.setAttribute('aria-pressed',on);fb.textContent=on?'Play animation':'Pause animation';pipe.classList.toggle('paused',on)});
-  if(reduce) fb.hidden=true;
 
   // services index: hover or focus on wide screens, tap to toggle on small ones
   var svcs=$$('#svc .svc');

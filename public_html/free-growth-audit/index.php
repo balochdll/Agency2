@@ -103,10 +103,11 @@ require __DIR__ . '/../includes/header.php';
     <div class="covers">
       <div class="audit rv" aria-label="Sample of the Growth Audit report">
         <div class="audit-head"><img src="/assets/img/mark-light.webp" alt="" width="60" height="70"><b>Growth Audit</b><span>Sample report</span></div>
-        <div class="audit-row"><b>SEO</b><span class="pill warn">Needs work</span><p>Search rankings, Google Business Profile and reviews, visibility in AI answers</p></div>
+        <div class="audit-row"><b>SEO</b><span class="pill warn">Needs work</span><p>Search rankings, visibility in AI answers</p></div>
         <div class="audit-row"><b>Social media</b><span class="pill good">Strong</span><p>Profile setup, posting activity, engagement</p></div>
         <div class="audit-row"><b>Website</b><span class="pill warn">Needs work</span><p>Speed and mobile, how easy it is to book, tracking</p></div>
-        <div class="audit-fix"><b>Your three priority fixes, in order</b><i></i><i></i><i></i></div>
+        <div class="audit-row"><b>Business profiles</b><span class="pill good">Strong</span><p>Google Business Profile and other listings, reviews</p></div>
+        <div class="audit-fix"><b>Then your full written report</b><i></i><i></i><i></i></div>
       </div>
       <ul class="cover-list"><li class="rv" style="--i:0"><h3>SEO</h3><p>Where you rank for what you sell, and whether AI answers mention you.</p></li><li class="rv" style="--i:1"><h3>Social media</h3><p>How your profiles are set up, how often you post and what gets a response.</p></li><li class="rv" style="--i:2"><h3>Website</h3><p>How fast it loads, how it works on a phone and how easy it is for a visitor to book or call.</p></li><li class="rv" style="--i:3"><h3>Business profiles</h3><p>The state of your Google Business Profile and other listings, and your reviews.</p></li></ul>
     </div>

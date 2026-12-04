@@ -46,7 +46,6 @@ require __DIR__ . '/includes/header.php';
             <span class="play"></span>
             <span class="tagline"><b>Ruth Oluwole</b><small>Starry Psychiatry &amp; Wellness</small></span>
           </button>
-          <blockquote class="quote">“In about a week, my website came to life.”</blockquote>
         </article>
         <article class="slide">
           <div class="proj stat"><b>500,000+</b><span>views on his first four videos, in under two weeks</span></div>
@@ -64,7 +63,6 @@ require __DIR__ . '/includes/header.php';
             <span class="play"></span>
             <span class="tagline"><b>Beryl</b><small>Luxe Radiance Beauty and Wellness</small></span>
           </button>
-          <blockquote class="quote">“Everything was seamless, and my website is absolutely beautiful.”</blockquote>
         </article>
         <article class="slide">
           <div class="proj"><img src="/assets/img/proj-fabio.jpg" alt="A framed print from the Umi Haiku Etsy shop" width="480" height="640"></div>
@@ -73,7 +71,6 @@ require __DIR__ . '/includes/header.php';
             <span class="play"></span>
             <span class="tagline"><b>Fabio</b><small>Umi Haiku</small></span>
           </button>
-          <blockquote class="quote">“Professional, responsive and always willing to listen to my ideas.”</blockquote>
         </article>
         <article class="slide">
           <div class="proj"><img src="/assets/img/work-estatekings.jpg" alt="The Estate Kings store on eBay" width="480" height="640"></div>
@@ -82,7 +79,6 @@ require __DIR__ . '/includes/header.php';
             <span class="play"></span>
             <span class="tagline"><b>Brian</b><small>The Estate Kings</small></span>
           </button>
-          <blockquote class="quote">“They’re a partner for your business.”</blockquote>
         </article>
       </div>
       <div class="picker" role="group" aria-label="Client stories">
@@ -210,48 +206,6 @@ require __DIR__ . '/includes/header.php';
   </div>
 </section>
 
-<section class="flow" id="system">
-  <div class="wrap">
-    <div class="head rv">
-      <h2>How a search becomes a booking.</h2>
-      <p class="lede">Four steps, all run by us. The gold one is where most businesses lose the lead.</p>
-    </div>
-    <div class="pipe-panel rv" id="pipe">
-      <ol class="pipe">
-        <li class="pstage" style="--d:0s">
-          <svg class="s-ico" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-          <h3>They find you</h3>
-          <ul class="srcs"><li>Google search and Maps</li><li>Instagram and Facebook</li><li>Paid ads</li></ul>
-          <span class="by">SEO, social media, ads</span>
-        </li>
-        <li class="link" aria-hidden="true" style="--d:1s"><i></i></li>
-        <li class="pstage" style="--d:1.5s">
-          <svg class="s-ico" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M8 21h8M12 17v4"/></svg>
-          <h3>They look you up</h3>
-          <p>Your website and Google profile have to convince them in a few seconds.</p>
-          <span class="by">Web design</span>
-        </li>
-        <li class="link" aria-hidden="true" style="--d:2.5s"><i></i></li>
-        <li class="pstage focal" style="--d:3s">
-          <svg class="s-ico" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/></svg>
-          <h3>An agent answers</h3>
-          <p>Calls, texts and chat get a reply in seconds, day or night.</p>
-          <span class="by">AI agents</span>
-        </li>
-        <li class="link" aria-hidden="true" style="--d:4s"><i></i></li>
-        <li class="pstage" style="--d:4.5s">
-          <svg class="s-ico" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4M9 15.5l2 2 4-4"/></svg>
-          <h3>They’re booked</h3>
-          <p>The appointment lands on your calendar with a reminder set.</p>
-          <span class="by">Automation</span>
-        </li>
-      </ol>
-      <div class="loop"><i aria-hidden="true"></i><p>Then follow-up asks for a review. Reviews lift your ranking, so more people find you.</p></div>
-      <button type="button" class="pipe-btn" id="flowBtn" aria-pressed="false">Pause animation</button>
-    </div>
-  </div>
-</section>
-
 <section class="work" id="work">
   <div class="wrap">
     <div class="head rv">
@@ -265,8 +219,7 @@ require __DIR__ . '/includes/header.php';
             <div><dt>The brief</dt><dd>Edward wanted videos online to promote his advocacy company.</dd></div>
             <div><dt>What we did</dt><dd>Produced his videos with professional backgrounds and captions, and posted them on Facebook and Instagram.</dd></div>
           </dl>
-          <p class="result"><b>500,000+ views</b><span>on the first four videos, in under two weeks.</span></p>
-          <button class="go watch" type="button" data-video="/assets/media/edward.mp4" data-poster="/assets/img/edward-wide.jpg">Watch Edward’s story <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+          <p class="result"><b>500,000+ views</b><span>on the first four videos, in under two weeks.</span></p></div>
       </article>
       <article class="case rv" style="--i:0">
         <div class="pic"><img src="/assets/img/work-starry.jpg" alt="Starry Psychiatry and Wellness homepage with booking buttons" loading="lazy" width="480" height="603"></div>
@@ -275,8 +228,7 @@ require __DIR__ . '/includes/header.php';
             <div><dt>The brief</dt><dd>Ruth needed a website for her practice.</dd></div>
             <div><dt>What we did</dt><dd>Designed and built the site, with appointment requests and a patient portal link.</dd></div>
           </dl>
-          <p class="result"><b>Live in about a week</b><span>from the first conversation.</span></p>
-          <button class="go watch" type="button" data-video="/assets/media/ruth.mp4" data-poster="/assets/img/poster-ruth.jpg">Watch Ruth’s story <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+          <p class="result"><b>Live in about a week</b><span>from the first conversation.</span></p></div>
       </article>
       <article class="case rv" style="--i:1">
         <div class="pic"><img src="/assets/img/work-luxe.jpg" alt="Luxe Radiance homepage with a book your consultation button" loading="lazy" width="480" height="666"></div>
@@ -285,10 +237,10 @@ require __DIR__ . '/includes/header.php';
             <div><dt>The brief</dt><dd>Beryl needed a website for her med spa.</dd></div>
             <div><dt>What we did</dt><dd>Built the site with treatment pages, a product shop and a consultation booking flow.</dd></div>
           </dl>
-          <p class="result"><b>Live within three weeks</b><span>and Beryl now gets regular appointments and product sales.</span></p>
-          <button class="go watch" type="button" data-video="/assets/media/beryl.mp4" data-poster="/assets/img/poster-beryl.jpg">Watch Beryl’s story <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+          <p class="result"><b>Live within three weeks</b><span>and Beryl now gets regular appointments and product sales.</span></p></div>
       </article>
     </div>
+    <p class="work-cta rv"><a class="btn btn-ink" href="#book">Book a free audit call <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
   </div>
 </section>
 
@@ -372,20 +324,12 @@ require __DIR__ . '/includes/header.php';
       <h2>Three ways to work with us.</h2>
       <p class="lede">Each one starts with the free audit call and a written quote, so you see the cost before you commit.</p>
     </div>
-    <div class="pk rv" id="pk" data-plan="1">
-      <div class="pk-left">
-        <div class="seg" role="group" aria-label="Choose a package">
-          <span class="seg-pill" aria-hidden="true"></span>
-          <button type="button" aria-pressed="false">One service</button>
-          <button type="button" aria-pressed="true">Growth</button>
-          <button type="button" aria-pressed="false">Growth with AI</button>
-        </div>
-        <div class="pk-panel"><h3>One service</h3><p>Pick the one thing you need most, such as ads, SEO or social media, and we run it for you.</p><a class="btn btn-gold" href="#book">Start with one service <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-        <div class="pk-panel on"><h3>Growth</h3><p>Ads, SEO and social media run together by one team, so each one feeds the others.</p><a class="btn btn-gold" href="#book">Book a free audit call <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-        <div class="pk-panel"><h3>Growth with AI</h3><p>Everything in Growth, plus AI agents on your phone, chat and follow-up.</p><a class="btn btn-gold" href="#book">Add AI agents <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-      </div>
-      <ul class="mods" aria-label="What each package includes"><li class="on" data-min="1" data-core="0" style="--k:0">Ads</li><li class="on" data-min="1" data-core="1" style="--k:1">SEO</li><li class="on" data-min="1" data-core="2" style="--k:2">Social media</li><li class="on" data-min="1" style="--k:3">Google Business Profile</li><li class="on" data-min="1" style="--k:4">Call and booking tracking</li><li class="on" data-min="0" style="--k:5">Monthly report</li><li class="on" data-min="1" style="--k:6">Monthly review call</li><li class="on" data-min="0" style="--k:7">One point of contact</li><li class="" data-min="2" style="--k:8">AI receptionist</li><li class="" data-min="2" style="--k:9">Website chat agent</li><li class="" data-min="2" style="--k:10">Follow-up and review requests</li><li class="" data-min="2" style="--k:11">CRM setup</li></ul>
-    </div>
+    <ul class="tiers">
+      <li class="rv" style="--i:0"><h3>One service</h3><p>Pick the one thing you need most, such as ads, SEO or social media, and we run it for you. You get a monthly report and one point of contact.</p></li>
+      <li class="rv" style="--i:1"><h3>Growth</h3><p>Ads, SEO, social media and your Google Business Profile, run together by one team so each one feeds the others. Includes call and booking tracking, a monthly report and a monthly review call.</p></li>
+      <li class="rv" style="--i:2"><h3>Growth with AI</h3><p>Everything in Growth, plus an AI receptionist, a website chat agent, follow-up and review requests, and CRM setup.</p></li>
+    </ul>
+    <p class="tiers-cta rv"><a class="btn btn-ink" href="#book">Book a free audit call <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
     <div class="pledge rv">
       <div class="pledge-head"><img src="/assets/img/mark-dark.webp" alt="" width="400" height="465" loading="lazy"><h3>What we guarantee</h3></div>
       <ul class="pledges">
