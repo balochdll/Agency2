@@ -1,0 +1,80 @@
+# ============================================================================
+# Keach Digital Agency: rules for the site's main .htaccess file
+#
+# Paste this whole block ABOVE the line "# BEGIN WordPress" in the .htaccess file
+# in the site's root folder. Do not remove the WordPress block below it:
+# WordPress still serves the blog.
+# ============================================================================
+
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# The shared parts and the stored files are private.
+RewriteRule ^(includes|storage)(/|$) - [F,L]
+
+# Retired pages and old links, each sent to the page that replaces it.
+RewriteRule ^facebook-advertising-services/?$ /paid-advertising-services/ [R=301,L]
+RewriteRule ^instagram-advertising-services/?$ /paid-advertising-services/ [R=301,L]
+RewriteRule ^pinterest-marketing-services/?$ /social-media-marketing/ [R=301,L]
+RewriteRule ^twitter-marketing-services/?$ /social-media-marketing/ [R=301,L]
+RewriteRule ^on-page-seo-services/?$ /organic-seo-services/ [R=301,L]
+RewriteRule ^off-page-seo-services/?$ /organic-seo-services/ [R=301,L]
+RewriteRule ^web-development-services/?$ /web-design-services/ [R=301,L]
+RewriteRule ^wordpress-development-services/?$ /web-design-services/ [R=301,L]
+RewriteRule ^shopify-development-services/?$ /ecommerce-development-services/ [R=301,L]
+RewriteRule ^software-development-services/?$ /app-development-services/ [R=301,L]
+RewriteRule ^portfolio/careism/?$ /portfolio/ [R=301,L]
+RewriteRule ^lp-seo/?$ /organic-seo-services/ [R=301,L]
+RewriteRule ^ppc-ads/?$ /paid-advertising-services/ [R=301,L]
+RewriteRule ^web-design-development/?$ /web-design-services/ [R=301,L]
+RewriteRule ^web-design-packages/?$ /web-design-services/#packages [R=301,NE,L]
+RewriteRule ^web-development-packages/?$ /web-design-services/#packages [R=301,NE,L]
+RewriteRule ^services/organic-seo/?$ /organic-seo-services/ [R=301,L]
+RewriteRule ^services/organic-seo/on-page/?$ /organic-seo-services/ [R=301,L]
+RewriteRule ^services/organic-seo/off-page/?$ /organic-seo-services/ [R=301,L]
+RewriteRule ^services/social-media-marketing/?$ /social-media-marketing/ [R=301,L]
+RewriteRule ^services/social-media-marketing/facebook/?$ /paid-advertising-services/ [R=301,L]
+RewriteRule ^services/social-media-marketing/instagram/?$ /paid-advertising-services/ [R=301,L]
+RewriteRule ^services/social-media-marketing/pinterest/?$ /social-media-marketing/ [R=301,L]
+RewriteRule ^services/social-media-marketing/twitter/?$ /social-media-marketing/ [R=301,L]
+RewriteRule ^services/paid-advertising/?$ /paid-advertising-services/ [R=301,L]
+RewriteRule ^services/web-design/?$ /web-design-services/ [R=301,L]
+RewriteRule ^services/web-development/?$ /web-design-services/ [R=301,L]
+RewriteRule ^services/web-development/ecommerce/?$ /ecommerce-development-services/ [R=301,L]
+RewriteRule ^services/web-development/shopify/?$ /ecommerce-development-services/ [R=301,L]
+RewriteRule ^services/web-development/wordpress/?$ /web-design-services/ [R=301,L]
+RewriteRule ^services/content-marketing/?$ /content-marketing-services/ [R=301,L]
+RewriteRule ^services/targeted-email-marketing/?$ /targeted-email-marketing-services/ [R=301,L]
+RewriteRule ^services/app-development/?$ /app-development-services/ [R=301,L]
+RewriteRule ^services/software-development/?$ /app-development-services/ [R=301,L]
+
+# Folded pages, December 2026. AWAITING SEO SIGN-OFF: do not paste these nine
+# lines until the SEO team has checked each address in Search Console.
+# To keep a page instead: revert its fold commit, delete its line here, and put
+# it back in sitemap-pages.xml and on the Services hub (see docs/redirect-map.md).
+RewriteRule ^digital-marketing-agency-dallas/?$ /locations/#dallas-austin [R=301,NE,L]
+RewriteRule ^digital-marketing-agency-in-austin/?$ /locations/#dallas-austin [R=301,NE,L]
+RewriteRule ^seo-packages/?$ /organic-seo-services/#packages [R=301,NE,L]
+RewriteRule ^ppc-packages/?$ /paid-advertising-services/#packages [R=301,NE,L]
+RewriteRule ^social-media-marketing-packages/?$ /social-media-marketing/#packages [R=301,NE,L]
+RewriteRule ^email-marketing-packages/?$ /targeted-email-marketing-services/#packages [R=301,NE,L]
+RewriteRule ^branding-packages/?$ /digital-branding-services/#packages [R=301,NE,L]
+RewriteRule ^ecommerce-packages/?$ /ecommerce-development-services/#packages [R=301,NE,L]
+RewriteRule ^website-development-packages/?$ /web-design-services/#packages [R=301,NE,L]
+
+# The homepage is our own file. WordPress's index.php is left untouched,
+# so a WordPress update cannot overwrite the homepage.
+# (Addresses such as /?s=word or /?p=123 still go to WordPress.)
+RewriteCond %{QUERY_STRING} !(^|&)(p|s|page_id|preview|preview_id|feed|cat|tag|author|attachment_id|rest_route)=
+RewriteRule ^$ /home.php [L]
+
+# Nobody should land on /home.php directly.
+RewriteCond %{THE_REQUEST} \s/home\.php[\s?]
+RewriteRule ^home\.php$ / [R=301,L]
+</IfModule>
+
+# Every other address works without a rule:
+#  - each PHP page is a real folder (for example /about-us/index.php), which the server opens directly;
+#  - anything that is not a real file or folder falls through to WordPress below (blog posts, /blog/, the legal pages).

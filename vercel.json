@@ -1,0 +1,334 @@
+{
+  "outputDirectory": "public_html",
+  "functions": {
+    "api/index.php": {
+      "runtime": "vercel-php@0.7.4",
+      "excludeFiles": "{public_html/assets/media/**,public_html/assets/img/**,.git/**}"
+    }
+  },
+  "routes": [
+    {
+      "src": "/(.*)",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/facebook-advertising-services/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/paid-advertising-services/"
+      }
+    },
+    {
+      "src": "^/instagram-advertising-services/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/paid-advertising-services/"
+      }
+    },
+    {
+      "src": "^/pinterest-marketing-services/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/social-media-marketing/"
+      }
+    },
+    {
+      "src": "^/twitter-marketing-services/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/social-media-marketing/"
+      }
+    },
+    {
+      "src": "^/on-page-seo-services/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/organic-seo-services/"
+      }
+    },
+    {
+      "src": "^/off-page-seo-services/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/organic-seo-services/"
+      }
+    },
+    {
+      "src": "^/web-development-services/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/web-design-services/"
+      }
+    },
+    {
+      "src": "^/wordpress-development-services/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/web-design-services/"
+      }
+    },
+    {
+      "src": "^/shopify-development-services/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/ecommerce-development-services/"
+      }
+    },
+    {
+      "src": "^/software-development-services/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/app-development-services/"
+      }
+    },
+    {
+      "src": "^/portfolio/careism/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/portfolio/"
+      }
+    },
+    {
+      "src": "^/lp-seo/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/organic-seo-services/"
+      }
+    },
+    {
+      "src": "^/ppc-ads/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/paid-advertising-services/"
+      }
+    },
+    {
+      "src": "^/web-design-development/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/web-design-services/"
+      }
+    },
+    {
+      "src": "^/web-design-packages/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/web-design-services/#packages"
+      }
+    },
+    {
+      "src": "^/web-development-packages/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/web-design-services/#packages"
+      }
+    },
+    {
+      "src": "^/services/organic-seo/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/organic-seo-services/"
+      }
+    },
+    {
+      "src": "^/services/organic-seo/on-page/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/organic-seo-services/"
+      }
+    },
+    {
+      "src": "^/services/organic-seo/off-page/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/organic-seo-services/"
+      }
+    },
+    {
+      "src": "^/services/social-media-marketing/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/social-media-marketing/"
+      }
+    },
+    {
+      "src": "^/services/social-media-marketing/facebook/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/paid-advertising-services/"
+      }
+    },
+    {
+      "src": "^/services/social-media-marketing/instagram/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/paid-advertising-services/"
+      }
+    },
+    {
+      "src": "^/services/social-media-marketing/pinterest/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/social-media-marketing/"
+      }
+    },
+    {
+      "src": "^/services/social-media-marketing/twitter/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/social-media-marketing/"
+      }
+    },
+    {
+      "src": "^/services/paid-advertising/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/paid-advertising-services/"
+      }
+    },
+    {
+      "src": "^/services/web-design/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/web-design-services/"
+      }
+    },
+    {
+      "src": "^/services/web-development/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/web-design-services/"
+      }
+    },
+    {
+      "src": "^/services/web-development/ecommerce/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/ecommerce-development-services/"
+      }
+    },
+    {
+      "src": "^/services/web-development/shopify/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/ecommerce-development-services/"
+      }
+    },
+    {
+      "src": "^/services/web-development/wordpress/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/web-design-services/"
+      }
+    },
+    {
+      "src": "^/services/content-marketing/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/content-marketing-services/"
+      }
+    },
+    {
+      "src": "^/services/targeted-email-marketing/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/targeted-email-marketing-services/"
+      }
+    },
+    {
+      "src": "^/services/app-development/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/app-development-services/"
+      }
+    },
+    {
+      "src": "^/services/software-development/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/app-development-services/"
+      }
+    },
+    {
+      "src": "^/digital-marketing-agency-dallas/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/locations/#dallas-austin"
+      }
+    },
+    {
+      "src": "^/digital-marketing-agency-in-austin/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/locations/#dallas-austin"
+      }
+    },
+    {
+      "src": "^/seo-packages/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/organic-seo-services/#packages"
+      }
+    },
+    {
+      "src": "^/ppc-packages/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/paid-advertising-services/#packages"
+      }
+    },
+    {
+      "src": "^/social-media-marketing-packages/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/social-media-marketing/#packages"
+      }
+    },
+    {
+      "src": "^/email-marketing-packages/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/targeted-email-marketing-services/#packages"
+      }
+    },
+    {
+      "src": "^/branding-packages/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/digital-branding-services/#packages"
+      }
+    },
+    {
+      "src": "^/ecommerce-packages/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/ecommerce-development-services/#packages"
+      }
+    },
+    {
+      "src": "^/website-development-packages/?$",
+      "status": 301,
+      "headers": {
+        "Location": "/web-design-services/#packages"
+      }
+    },
+    {
+      "src": "^/(includes|storage)(/.*)?$",
+      "dest": "/api/index.php?__path=/$1$2"
+    },
+    {
+      "src": "^/(.*\\.php)$",
+      "dest": "/api/index.php?__path=/$1"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "^/(.*)$",
+      "dest": "/api/index.php?__path=/$1"
+    }
+  ]
+}
